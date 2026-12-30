@@ -1,0 +1,133 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.quiz-container {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #555;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: #667eea;
+    transition: width 0.3s;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.answer-btn {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    text-align: left;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.answer-btn:hover:not(:disabled) {
+    background: #eeeaff;
+    border-color: #667eea;
+}
+
+.answer-btn:disabled {
+    cursor: not-allowed;
+}
+
+.correct {
+    background: #b7f7c1;
+    border-color: green;
+}
+
+.wrong {
+    background: #ffbaba;
+    border-color: red;
+}
+
+#next-btn, #result-box button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#next-btn:hover, #result-box button:hover {
+    background: #4d5fc4;
+}
+
+.hide {
+    display: none;
+}
+
+#result-box {
+    text-align: center;
+}
+
+#score {
+    font-size: 24px;
+    color: #667eea;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+@media (max-width: 480px) {
+    .quiz-container {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
